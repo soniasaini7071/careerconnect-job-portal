@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CareerConnect – Job Portal
 
 CareerConnect is a responsive Job Portal web application built using React.js, JavaScript and CSS.
@@ -53,3 +54,7 @@ This is a frontend demonstration project. Login and signup are demo interfaces, 
 **Soniya Saini**
 
 BCA Student | Aspiring Web Developer
+=======
+# careerconnect-job-portal
+responsive job portal build using react.js
+>>>>>>> 631238880cf6bb4f52ccae7229a875dfa224a0cd
