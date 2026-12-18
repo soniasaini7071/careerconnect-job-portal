@@ -1,21 +1,25 @@
-<<<<<<< HEAD
-# CareerConnect – Job Portal
 
-CareerConnect is a responsive Job Portal web application built using React.js, JavaScript and CSS.
+# CareerConnect - Job Portal
+
+A responsive Job Portal web application built using React.js, JavaScript, HTML, and CSS.
+
+## About the Project
+
+CareerConnect is a frontend-based job portal that helps users explore job opportunities, search and filter jobs, save jobs, and manage their applications.
 
 ## Features
 
 - User Signup and Login Interface
-- Browse available jobs
-- Search jobs by title
-- Filter jobs by location, category and experience
-- Sort jobs
-- Save and bookmark jobs
-- Apply for jobs
+- Browse Available Jobs
+- Search Jobs by Title
+- Filter Jobs by Location, Category, and Experience
+- Sort Available Jobs
+- Save and Bookmark Jobs
+- Apply for Jobs
 - View My Applications
-- Delete applications
-- Responsive user interface
-- LocalStorage data persistence
+- Delete Applications
+- Responsive User Interface
+- LocalStorage Data Persistence
 
 ## Technologies Used
 
@@ -28,33 +32,37 @@ CareerConnect is a responsive Job Portal web application built using React.js, J
 
 ## Installation and Setup
 
-1. Clone or download this repository.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Install dependencies:
+1. Clone the repository:
 
-```bash
-npm install
-```
+   git clone https://github.com/soniasaini7071/careerconnect-job-portal.git
 
-5. Start the development server:
+2. Open the project folder.
 
-```bash
-npm run dev
-```
+3. Install dependencies:
 
-6. Open the local URL shown in the terminal.
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+5. Open the local URL displayed in the terminal.
 
 ## Project Note
 
-This is a frontend demonstration project. Login and signup are demo interfaces, and application data is stored using browser LocalStorage. It does not include backend authentication or actual resume file uploads.
+This is a frontend demonstration project.
+
+- Signup and Login are demo interfaces.
+- Application data is stored in browser LocalStorage.
+- No backend authentication or database is connected.
+- Actual resume file uploading is not implemented.
 
 ## Developer
 
 **Soniya Saini**
 
 BCA Student | Aspiring Web Developer
-=======
-# careerconnect-job-portal
-responsive job portal build using react.js
->>>>>>> 631238880cf6bb4f52ccae7229a875dfa224a0cd
+
+## GitHub Repository
+
+https://github.com/soniasaini7071/careerconnect-job-portal
